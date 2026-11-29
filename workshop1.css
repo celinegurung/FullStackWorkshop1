@@ -1,0 +1,123 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f1f1;
+    color: #333;
+}
+
+header {
+    background-color: white;
+    padding: 30px 80px;
+}
+
+.logo h1 {
+    color: #04AA6D;
+    font-size: 35px;
+}
+
+.logo span {
+    color: #282A35;
+}
+
+.logo p {
+    color: gray;
+}
+
+nav {
+    background-color: #B5EAD7;
+}
+
+nav ol {
+    display: flex;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 22px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #038857;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 220px 1fr 220px;
+    gap: 20px;
+    padding: 20px;
+    align-items: start;
+}
+
+aside {
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+aside h2 {
+    color: #04AA6D;
+    margin-bottom: 15px;
+}
+
+aside ul {
+    list-style: none;
+}
+
+aside li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+aside a {
+    text-decoration: none;
+    color: #333;
+}
+
+aside a:hover {
+    color: #04AA6D;
+}
+
+main {
+    min-width: 0;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+section h2 {
+    color: #04AA6D;
+    margin-bottom: 12px;
+}
+
+section p {
+    text-align: justify;
+    margin-bottom: 10px;
+}
+
+footer {
+    background-color: #282A35;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer h2 {
+    color: #04AA6D;
+    
+}
+
